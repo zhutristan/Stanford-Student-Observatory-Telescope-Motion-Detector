@@ -1,0 +1,1 @@
+# Stanford-Student-Observatory-Telescope-Motion-Detector
