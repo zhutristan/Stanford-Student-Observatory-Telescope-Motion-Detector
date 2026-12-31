@@ -2,8 +2,7 @@
 
 Built a low-cost motion and collision-warning system for the 24" Cassegrain/Newtonian telescope at the Stanford Student Observatory from a repurposed Pixhawk 2.4.8 drone flight controller.
 
-![<img width="1440" height="1920" alt="4c7a2c15-8e05-453f-817c-5e8f33f7e87a" src="https://github.com/user-attachments/assets/5d137d1e-5a53-4d2f-aaf3-8c6a79eadfdb" /> with the 24" telescope and the motion detector](![Uploading 4c7a2c15-8e05-453f-817c-5e8f33f7e87a.jpeg…]()
-)
+<img width="1440" height="1920" alt="4c7a2c15-8e05-453f-817c-5e8f33f7e87a" src="https://github.com/user-attachments/assets/5d137d1e-5a53-4d2f-aaf3-8c6a79eadfdb" /> Me with the 24" telescope and the motion detector
 
 ## Motivation
 
