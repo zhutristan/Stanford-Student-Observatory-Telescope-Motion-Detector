@@ -53,6 +53,10 @@ Download and install [QGroundControl](http://qgroundcontrol.com/) on a laptop �
 
 Power the board on (micro-USB or LiPo) — a **green blink every 4 seconds** means the script is running and the telescope is reading as stationary. Rotate the mount past ~0.8°/s and the LED should switch to rapid red flashing with an audible beep.
 
+### 5. \[Optional: Live Readout]
+
+In QGroundControl, click on the logo/main icon and select "fly". Ignoring all error messages (except power issues), the flight log should print the live degrees/sec readout of the onboard sensors as well as the status (IDLE or MOVING). 
+
 ## Configuration
 
 All thresholds live as constants at the top of `motion_alarm_firmware.lua` and can be tuned for a different mount or sensitivity requirement:
@@ -65,6 +69,11 @@ All thresholds live as constants at the top of `motion_alarm_firmware.lua` and c
 | `LOOP_MS` | 100 ms | script update rate (10 Hz) |
 | `MOVING_BEEP_PERIOD_MS` | 300 ms | buzzer on/off cycle while alarmed |
 | `HEARTBEAT_PERIOD_MS` | 4000 ms | idle "I'm alive" blink interval |
+
+
+
+https://github.com/user-attachments/assets/380203ec-c648-4a38-8ba8-aae3bbdc4e06
+Quick demonstration video (still attached to old drone body)
 
 ## Acknowledgments
 
