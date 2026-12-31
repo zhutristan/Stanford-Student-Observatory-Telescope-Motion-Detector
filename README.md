@@ -73,6 +73,7 @@ All thresholds live as constants at the top of `motion_alarm_firmware.lua` and c
 
 
 https://github.com/user-attachments/assets/380203ec-c648-4a38-8ba8-aae3bbdc4e06
+
 Quick demonstration video (still attached to old drone body)
 
 ## Acknowledgments
